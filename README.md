@@ -91,3 +91,21 @@ Ouvrez simplement le fichier `frontend/int.html` dans votre navigateur ou utilis
 *   **Cartes :** `/api/cartes` (Stock, Circulation, Import...)
 *   **TPE :** `/api/tpe` (Parc, Maintenance, Transferts...)
 *   **Décharges :** `/api/decharges` (Génération et suivi des bons)
+
+## Fonctionnalités Principales
+* Gestion des stocks : Suivi en temps réel des stocks de cartes et de TPE par structure.
+* Circulation : Suivi du matériel déployé sur le terrain avec gestion automatique des états d'expiration.
+* Décharges : Workflow formalisé (workflows types 1, 2 et 3) pour l'encadrement des transferts et de la maintenance.
+* Suivi maintenance : Gestion complète des dossiers d'anomalies avec traçabilité de bout en bout.
+* Commandes CIB : Tunnel de commande de TPE soumis à un circuit de validation interne.
+* Archivage : Processus d'archivage automatique pour les cartes arrivées à expiration.
+* Audit : Journalisation immuable de l'intégralité des actions menées sur l'application.
+* Cartographie : Visualisation géographique interactive des stations-service sur une carte de l'Algérie.
+
+## Sécurité & Optimisation
+
+- Authentification : Sécurisée par jetons JWT (JSON Web Tokens) avec une durée de validité de 24 heures.
+- Chiffrement : Hachage robuste des mots de passe en base de données via bcryptjs (10 rounds de sel).
+- Contrôle d'accès : Restriction stricte des privilèges basée sur le rôle de l'utilisateur et son positionnement dans la hiérarchie structurelle.
+- Performance : Cache utilisateur géré en mémoire (TTL de 60 secondes, invalidé instantanément lors de modifications) pour limiter les requêtes redondantes.
+- Protection CORS : Configuration rigoureuse des partages de ressources HTTP restreinte au domaine du frontend.
