@@ -1,11 +1,11 @@
 # naftal-project
-# ⛽ NAFTAL - Gestion des Cartes à Puce et TPE
+# ⛽ NAFTAL - Gestion de paiement - Cartes NAFTALCARD et TPE
 
-Une application complète pour la gestion, le suivi et la maintenance des cartes à puce et des Terminaux de Paiement Électronique (TPE) au sein du réseau NAFTAL.
-
+Une application complète pour la gestion, le suivi et la maintenance des cartes et des Terminaux de Paiement Électronique (TPE) au sein du réseau NAFTAL.
+(ce projet a été réalisé pour notre pfe 2026)
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 Le projet est divisé en deux parties principales :
 *   **Frontend :** Interface utilisateur en Vanilla JavaScript.
