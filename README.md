@@ -87,27 +87,6 @@ L'accès est géré selon une hiérarchie stricte (DPE > District > Agence > Ant
 
 ---
 
-##  Installation & Lancement
-
-### 1. Prérequis
-* Node.js (v18+)
-* PostgreSQL (v14+)
-
-### 2. Backend
-```bash
-cd backend
-npm install
-cp .env.example .env
-# Configurez DATABASE_URL et JWT_SECRET dans le fichier .env
-npx prisma migrate dev
-npm start
-```
-
-### 3. Frontend
-Ouvrez simplement le fichier `frontend/int.html` dans votre navigateur ou utilisez un serveur local (ex: Live Server).
-
----
-
 ## 🔌 Endpoints API
 
 ### Authentification (`/api/auth`)
@@ -158,4 +137,23 @@ Ouvrez simplement le fichier `frontend/int.html` dans votre navigateur ou utilis
 
 ---
 
+##  Installation & Lancement
 
+### 1. Prérequis
+* Node.js (v18+)
+* PostgreSQL (v14+)
+
+### 2. Backend
+```bash
+cd backend
+npm install
+cp .env.example .env
+# Configurez DATABASE_URL et JWT_SECRET dans le fichier .env
+npx prisma migrate dev
+npm start
+```
+
+### 3. Frontend
+Ouvrez simplement le fichier `frontend/int.html` dans votre navigateur ou utilisez un serveur local (ex: Live Server).
+
+---
