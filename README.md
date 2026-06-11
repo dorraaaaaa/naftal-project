@@ -24,6 +24,8 @@ graph TD
 
 ### Backend (`/backend`)
 Point d'entrée : `server.js`
+*  `server.js` :  Point d'entrée Express
+*  `package.json` : Dépendances Node.js
 *   `prisma/` : Schéma de base de données (`schema.prisma`) et migrations.
 *   `src/config/` : Configuration (ex: instance Prisma).
 *   `src/controllers/` : Logique métier (Auth, Cartes, TPE, Décharges, etc.).
@@ -38,7 +40,9 @@ Point d'entrée : `int.html`
 *   `cards.js`, `tpe.js` : Logique métier de l'interface.
 *   `pdf-report.js` : Génération de rapports.
 *   `scope.js` : Gestion des droits d'accès côté client.
-
+*   `int.html` : Page principale (interface)
+*   `renderers.js` : Rendu des listes/tableaux
+*    `tpe.js` : Logique TPE (UI)
 ---
 
 ## 🛠️ Technologies
