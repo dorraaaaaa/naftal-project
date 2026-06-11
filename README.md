@@ -50,8 +50,8 @@ Point d'entrée : `int.html`
 | Catégorie | Technologies |
 | :--- | :--- |
 | **Backend** | Node.js, Express 5.x, Prisma, JWT, bcryptjs, exceljs, pdfkit, multer |
-| **Base de données** | PostgreSQL (Production), SQLite (Développement local) |
-| **Frontend** | Vanilla JavaScript (ES6+), Leaflet (Cartographie), OpenStreetMap |
+| **Base de données** | PostgreSQL (Production)/supabase , SQLite (Développement local) |
+| **Frontend** | HTML, CSS, Vanilla JavaScript (ES6+), Leaflet (Cartographie), OpenStreetMap |
 
 ---
 
