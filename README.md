@@ -91,6 +91,7 @@ Ouvrez simplement le fichier `frontend/int.html` dans votre navigateur ou utilis
 *   **Cartes :** `/api/cartes` (Stock, Circulation, Import...)
 *   **TPE :** `/api/tpe` (Parc, Maintenance, Transferts...)
 *   **Décharges :** `/api/decharges` (Génération et suivi des bons)
+---
 
 ## Fonctionnalités Principales
 * Gestion des stocks : Suivi en temps réel des stocks de cartes et de TPE par structure.
