@@ -55,7 +55,7 @@ Point d'entrée : `int.html`
 
 ---
 
-## ✨ Fonctionnalités Principales
+##  Fonctionnalités Principales
 
 * **Gestion des stocks :** Suivi en temps réel des stocks de cartes et de TPE par structure.
 * **Circulation :** Suivi du matériel déployé sur le terrain avec gestion automatique des états d'expiration.
@@ -87,7 +87,7 @@ L'accès est géré selon une hiérarchie stricte (DPE > District > Agence > Ant
 
 ---
 
-## 🚀 Installation & Lancement
+##  Installation & Lancement
 
 ### 1. Prérequis
 * Node.js (v18+)
