@@ -42,7 +42,7 @@ Point d'entrée : `int.html`
 *   `scope.js` : Gestion des droits d'accès côté client.
 *   `int.html` : Page principale (interface)
 *   `renderers.js` : Rendu des listes/tableaux
-*    `tpe.js` : Logique TPE (UI)
+
 ---
 
 ## 🛠️ Technologies
