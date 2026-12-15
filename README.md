@@ -3,7 +3,6 @@
 
 Une application complète pour la gestion, le suivi et la maintenance des cartes et des Terminaux de Paiement Électronique (TPE) au sein du réseau NAFTAL.
 
-- (pfe -2026)
 ---
 
 ##  Architecture
